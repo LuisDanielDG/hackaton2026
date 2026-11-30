@@ -15,3 +15,11 @@
 - Generado: migración de Django para sincronizar el modelo de usuario personalizado.
 - Archivos afectados: `accounts/migrations/0002_alter_user_date_joined.py` y `docs/AI_LOG.md`.
 - Revisión humana: pendiente.
+
+## 2026-11-30 15:38:37 -06:00
+
+- Herramienta y modelo: OpenCode, `openai/gpt-5.6-terra`.
+- Solicitud resumida: crear el esqueleto Django `config` con las apps indicadas, dependencias y configuración por variables de entorno, sin modelos.
+- Generado: configuración inicial y paquetes de apps vacíos.
+- Archivos afectados: `requirements.txt`, `config/settings.py`, `accounts/models.py`, `accounts/admin.py`, `accounts/migrations/`, `profiles/`, `projects/`, `challenges/`, `notifications/` y este registro.
+- Revisión humana: pendiente.
